@@ -1,11 +1,4 @@
-"""
-ytbPy
------
-A Python library for interacting with YouTube.
-"""
+from . import channel, playlist, search, video
 
-__version__ = "0.1.1"
-
-from . import video, playlist, channel, search
-
-__all__ = ["video", "playlist", "channel", "search"]
+__version__ = "0.2.0"
+__all__ = ["channel", "playlist", "search", "video"]
